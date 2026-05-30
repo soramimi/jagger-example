@@ -1,3 +1,16 @@
 bin/
 build/
 .qtcreator/
+*.o
+*.d
+jagger/Makefile
+jagger/config.h
+jagger/config.log
+jagger/config.status
+jagger/model/
+jagger/src/.deps/
+jagger/src/Makefile
+jagger/src/jagger
+jagger/src/train_jagger
+jagger/stamp-h1
+jagger/tools/Makefile
